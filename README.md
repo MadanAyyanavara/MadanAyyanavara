@@ -69,13 +69,6 @@ AI-powered productivity tool for PDF summarization and contextual Q&A.
 
 ---
 
-## 📊 GitHub Stats
-
-![A Madan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MadanAyyanavara&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MadanAyyanavara&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🎓 Education & Certifications
 
 - **B.E. Computer Science** | JSS Science and Technology University, Mysuru
@@ -87,9 +80,9 @@ AI-powered productivity tool for PDF summarization and contextual Q&A.
 ## 📫 Let's Connect!
 
 - **LinkedIn**: [a-madan-883305256](https://www.linkedin.com/in/a-madan-883305256)
-- **Portfolio**: [madanayyanavara.github.io](https://madanayyanavara.github.io)
+- **Portfolio**: [https://portpholio-liart-seven.vercel.app/](https://portpholio-liart-seven.vercel.app/)
 - **Email**: [madanayyanavaragmail.com](mailto:madanayyanavaragmail.com)
-- **Location**: Mysuru, India
+- **Location**: Bengaluru, India
 
 ---
 
